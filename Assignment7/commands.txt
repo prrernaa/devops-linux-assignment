@@ -1,0 +1,10 @@
+Please find my submission for the assignment:
+
+🔗 GitHub Repository:
+https://github.com/prrernaa/docker-flask-node
+Branch: k8s-deployment
+
+
+1. Pods running : kubectl get pods
+2. Services     : kubectl get svc 
+3. Application running : minikube service frontend-service
